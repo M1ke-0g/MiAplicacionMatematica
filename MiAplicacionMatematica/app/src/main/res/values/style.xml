@@ -1,0 +1,27 @@
+<resources>
+
+    <!-- Tema principal de la aplicación -->
+    <style name="Theme.MiAplicacionMatematica" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0D47A1</item> <!-- Azul oscuro -->
+        <item name="colorPrimaryVariant">#1976D2</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFC107</item> <!-- Amarillo -->
+        <!-- Evita duplicados innecesarios -->
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/background_light</item>
+    </style>
+
+    <!-- Estilo para los botones de MaterialButton -->
+    <style name="BotonEstilizado" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">#1976D2</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+</resources>

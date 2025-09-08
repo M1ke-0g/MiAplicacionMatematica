@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D47A1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/edtX1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="X1"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1976D2"/>
+
+        <EditText
+            android:id="@+id/edtY1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Y1"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1976D2"/>
+
+        <EditText
+            android:id="@+id/edtX2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="X2"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1976D2"/>
+
+        <EditText
+            android:id="@+id/edtY2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Y2"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1976D2"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPendiente"
+            style="@style/BotonEstilizado"
+            android:text="Pendiente"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPuntoMedio"
+            style="@style/BotonEstilizado"
+            android:text="Punto Medio"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCuadrante"
+            style="@style/BotonEstilizado"
+            android:text="Cuadrante"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDistanciaOrigen"
+            style="@style/BotonEstilizado"
+            android:text="Distancia al Origen"/>
+
+        <TextView
+            android:id="@+id/tvResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:paddingTop="16dp"
+            android:background="#1976D2"
+            android:gravity="center"/>
+
+    </LinearLayout>
+</ScrollView>
